@@ -1,0 +1,22 @@
+[general]
+name=DASTA Service Territories
+version=0.1.0
+description=Group field service sites by annual work and flag territories over capacity.
+description[de]=Wartungsstandorte nach Jahresaufwand gruppieren und überlastete Gebiete erkennen.
+about=Build a colour-coded temporary point layer using visits per year and minutes per visit. Compare 1 to 12 teams with equal annual capacity. Local 2D point files or memory layers only, up to 10000 features. Requires a projected metric CRS or local WGS 84 data. Includes sample data. No extra dependencies, accounts, routing or external services.
+about[de]=Erzeugt einen farbigen temporären Punktlayer aus Einsätzen pro Jahr und Minuten je Einsatz. Vergleicht 1 bis 12 Teams gleicher Kapazität. Für lokale 2D-Punktdateien oder Speicherlayer bis 10000 Objekte in einem projizierten metrischen KBS oder regional in WGS 84. Mit Beispiel. Keine Zusatzpakete, Konten, Routen oder externen Dienste.
+author=DASTA GmbH
+email=dasta@dasta-gmbh.de
+license=GPL-3.0-or-later
+qgisMinimumVersion=3.40
+qgisMaximumVersion=4.99
+category=Vector
+experimental=True
+deprecated=False
+server=False
+hasProcessingProvider=False
+tags=field service,maintenance,territories,capacity,workload
+changelog=0.1.0 First local test version with annual workload, capacity warnings and a synthetic example.
+repository=https://github.com/DASTA-GmbH/qgis-service-territories
+tracker=https://github.com/DASTA-GmbH/qgis-service-territories/issues
+homepage=https://github.com/DASTA-GmbH/qgis-service-territories#readme
