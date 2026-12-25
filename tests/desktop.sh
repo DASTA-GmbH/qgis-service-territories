@@ -3,7 +3,7 @@
 set -eu
 cd "$(dirname "$0")/.."
 export DSTA_LANG="${1:-en}"
-export DSTA_ZIP="$PWD/dasta_service_territories-0.1.0.zip"
+export DSTA_ZIP="$PWD/dasta_service_territories-0.1.1.zip"
 export DSTA_TEST="$(mktemp -d)"
 export HOME="$DSTA_TEST"
 export XDG_RUNTIME_DIR="$DSTA_TEST/runtime"

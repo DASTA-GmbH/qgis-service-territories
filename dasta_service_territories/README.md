@@ -1,4 +1,6 @@
-# DASTA Service Territories 0.1.0
+# DASTA Service Territories 0.1.1
+
+[Illustrated walkthrough](https://www.dasta-gmbh.de/en/insights/qgis-service-territories/)
 
 [Deutsch](README.de.md) · Experimental GitHub prerelease for QGIS Desktop 3.40 and later. No QGIS plugin catalogue approval.
 
@@ -6,7 +8,7 @@ Two maintenance teams have 60 hours each. The six example sites require 120 hour
 
 ## Try it in two minutes
 
-1. In QGIS, choose **Plugins → Manage and Install Plugins → Install from ZIP**. Select `dasta_service_territories-0.1.0.zip`. Enable the plugin if needed.
+1. In QGIS, choose **Plugins → Manage and Install Plugins → Install from ZIP**. Select `dasta_service_territories-0.1.1.zip`. Enable the plugin if needed.
 2. Open **Vector → DASTA Service Territories → Plan service territories…**. Choose **Example with 6 sites** as the point layer. The coordinates and workload figures in [sample.geojson](sample.geojson) are fictional.
 3. Set **2 teams** and **60 annual hours per team**. Click **Plan territories**. Zoom to the new layer if necessary and expand the legend.
 4. Triangles to the west mark the overloaded team. Circles to the east mark a team with spare time.

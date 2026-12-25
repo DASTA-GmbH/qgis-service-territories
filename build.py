@@ -5,7 +5,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 root = Path(__file__).resolve().parent
 src = root / 'dasta_service_territories'
-files = ('LICENSE', 'README.md', 'README.de.md', '__init__.py', 'layers.py',
+files = ('LICENSE', 'README.md', 'README.de.md', '__init__.py', 'layers.py', 'icon.svg',
          'metadata.txt', 'planner.py', 'plugin.py', 'sample.geojson')
 metadata = ConfigParser(interpolation=None)
 metadata.read(src / "metadata.txt", encoding="utf-8")

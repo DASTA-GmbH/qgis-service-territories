@@ -1,4 +1,6 @@
-# DASTA Service Territories 0.1.0
+# DASTA Service Territories 0.1.1
+
+[Anleitung mit Karte](https://www.dasta-gmbh.de/wissen/qgis-service-territories/)
 
 [English](README.md) · Experimentelle GitHub-Vorabversion für QGIS Desktop ab 3.40. Keine Freigabe im QGIS-Katalog.
 
@@ -6,7 +8,7 @@ Zwei Wartungsteams haben je 60 Stunden frei. Die sechs Standorte im Beispiel bra
 
 ## In zwei Minuten ausprobieren
 
-1. In QGIS unter **Erweiterungen → Erweiterungen verwalten und installieren → Aus ZIP installieren** die Datei `dasta_service_territories-0.1.0.zip` wählen. Bei Bedarf die Erweiterung aktivieren.
+1. In QGIS unter **Erweiterungen → Erweiterungen verwalten und installieren → Aus ZIP installieren** die Datei `dasta_service_territories-0.1.1.zip` wählen. Bei Bedarf die Erweiterung aktivieren.
 2. **Vektor → DASTA Service Territories → Servicegebiete planen…** öffnen. Als Punktlayer **Beispiel mit 6 Standorten** wählen. Die erfundenen Koordinaten und Einsatzwerte stammen aus [sample.geojson](sample.geojson). Es sind keine Kundendaten.
 3. **2 Teams**, **60 Jahresstunden je Team** einstellen und **Gebiete planen** drücken. Falls die Punkte außerhalb des Kartenausschnitts liegen, auf den neuen Layer zoomen und die Legende aufklappen.
 4. Links markieren Dreiecke das überlastete Team. Rechts markieren Kreise ein Team mit Reserve. Die Tabelle zeigt das Ergebnis für beide Gebiete.

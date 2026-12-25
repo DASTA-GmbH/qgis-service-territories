@@ -6,7 +6,7 @@ export LC_ALL=C.UTF-8
 export HOME="$(mktemp -d)"
 export XDG_RUNTIME_DIR="$HOME/runtime"
 mkdir -m 700 "$XDG_RUNTIME_DIR"
-zip=dasta_service_territories-0.1.0.zip
+zip=dasta_service_territories-0.1.1.zip
 date -u
 sha256sum "$zip"
 /usr/bin/python3 -m zipfile -e "$zip" "$HOME"
